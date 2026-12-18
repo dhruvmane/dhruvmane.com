@@ -77,13 +77,13 @@ let Projects = [
         ]
      },
      {
-          name: "Mahal",
-          link: "https://github.com/dhruvmane/mahal",
+          name: "knovel",
+          link: "https://knovel.ink/",
           tagline: "Work in Progress",
-          description: "opensource spotify-esque client for locally installed music.",
+          description: "A free webnovels reading + publishing platform.",
           stack: [
-               "Typescript", "Rust",
-               "Sveltekit", "Tauri"
+               "Typescript", "drizzle",
+               "Sveltekit", "postgresql"
           ]
      },
      {
@@ -127,26 +127,7 @@ let Projects = [
             "express", "tailwind", "GSAP",
             "firebase"
           ]
-     },
-  {
-       name: "Sculk",
-       link: "https://github.com/officialbarden/sculk-cli",
-       tagline: "Hobby Project",
-       description: "a library/package manager for minecraft's ingame scripting language: mcfunction.",
-       stack: [
-         "Go", "cobra-cli",
-         "astro", "svelte"
-       ]
-  },
-  {
-       name: "Death Animations",
-       link: "https://modrinth.com/project/gibbing",
-       tagline: "Hobby Project",
-       description: "physics-based game mod scripted in mcfunction that adds exploding entities.",
-       stack: [
-         "mcfunction"
-       ]
-  }
+     }
 ]
 
 export { Talents, Projects, }
